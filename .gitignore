@@ -1,0 +1,21 @@
+# Dependências e builds
+node_modules/
+dist/
+
+# Configuração local (credenciais)
+.env
+
+# Bancos de dados e backups com dados reais
+*.db
+*.db-shm
+*.db-wal
+Saida/BKP Postgree/
+Saida/snapshot-dados.json
+
+# Versão SQLite legada e documentação da infraestrutura antiga (não versionadas)
+Saida/spx-escala/
+Saida/documentacao-spx-escala.md
+
+# Arquivos locais
+.claude/
+Thumbs.db
